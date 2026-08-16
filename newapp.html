@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Search App</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f4f6f9; }
+    .container { max-width: 800px; margin: auto; }
+    .input-group { margin-bottom: 15px; }
+    input[type="text"] { padding: 8px 12px; width: 280px; font-size: 14px; border: 1px solid #ccc; border-radius: 4px; }
+    input.error { border: 2px solid red !important; outline: none; }
+    .error-msg { color: red; font-size: 13px; margin-top: 5px; display: none; }
+    button { padding: 8px 15px; font-size: 14px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 4px; }
+    button:hover { background: #0056b3; }
+    .btn-danger { background: #dc3545; }
+    .btn-danger:hover { background: #bd2130; }
+    .card { background: white; padding: 15px; border-radius: 6px; margin-bottom: 12px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); display: none; }
+    .section { margin-top: 25px; background: #fff; padding: 15px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>News Search App</h2>
+
+    <!-- Input and Validation -->
+    <div class="input-group">
+      <input type="text" id="searchInput" placeholder="ស្វែងរកព័ត៌មាន...">
+      <button id="searchBtn">ស្វែងរក</button>
+      <div id="errorMsg" class="error-msg"></div>
+    </div>
+
+    <!-- Search History -->
+    <div class="section">
+      <h3>ប្រវត្តិស្វែងរក (Search History)</h3>
+      <ul id="historyList"></ul>
+    </div>
+
+    <!-- Search Results -->
+    <div class="section">
+      <h3>លទ្ធផលស្វែងរក (Results)</h3>
+      <div id="results"></div>
+    </div>
+
+    <!-- Saved Articles -->
+    <div class="section">
+      <h3>អត្ថបទដែលបានរក្សាទុក (Saved Articles)</h3>
+      <div id="saved"></div>
+    </div>
+  </div>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="newsapp.js"></script>
+</body>
+</html>
